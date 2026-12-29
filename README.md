@@ -1,4 +1,4 @@
-# Projeto Pokemon
+# Projeto Hotel Paraíso
 
 ## Project setup
 ```
